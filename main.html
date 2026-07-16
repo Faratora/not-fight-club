@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Not Fight Club</title>
+	 <link rel="stylesheet" href="./css/base.css">
+    <link rel="stylesheet" href="./css/index.css">   
+    <link rel="stylesheet" href="./css/header.css">   
+</head>
+<body>
+<!--Главный экран-->
+<header>
+    <nav class="header-nav container">
+        <div data-screen="main" class="nav-link active">Main</div>
+        <div class="header-nav__wrapper">
+        <ul class="header-nav__list">
+            <li><a href="index.html" data-screen="home" class="header-nav__item">Home</a></li>
+            <li><a href="character.html" data-screen="profile" class="header-nav__item">Character</a></li>
+            <li><a href="setup.html" data-screen="settings" class="header-nav__item">Settings</a></li>
+        </ul>
+        </div>
+    </nav>
+</header>
+	
+<div class="avatar-options">
+            <img src="assets/avatar/general.png" data-avatar="assets/avatar/general.png">
+            <img src="assets/avatar/swat.png" data-avatar="assets/avatar/swat.png">
+            <img src="assets/avatar/tanker.png" data-avatar="assets/avatar/tanker.png">
+            <img src="assets/avatar/soldier_with_binoculars.png"
+                data-avatar="assets/avatar/soldier_with_binoculars.png">
+        </div>
+
+
+ <div class="avatar-options">
+            <img src="assets/avatar/agent.png" data-avatar="assets/avatar/agent.png">
+            <img src="assets/avatar/criminal.png" data-avatar="assets/avatar/criminal.png">
+            <img src="assets/avatar/gangster.png" data-avatar="assets/avatar/gangster.png">
+            
+        </div>       
+
+<div class="screen" id="homeScreen">
+    <a href="battle.html" id="newBattleBtn" data-screen="battle" class="btn">Fight!</a>
+<!--<button id="newBattleBtn">Fight!</button>-->
+</div>
+
+
+
+</body>
+</html>
