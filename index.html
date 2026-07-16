@@ -1,23 +1,22 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Not fight club</title>
-    <link rel="stylesheet" href="styles.css">
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Create Your Character</title>
+    <link rel="stylesheet" href="./css/base.css">
+    <link rel="stylesheet" href="./css/index.css">   
+    <link rel="stylesheet" href="./css/header.css">    
 </head>
 <body>
-    <header>
-    <nav class="header-nav">
-        <div data-screen="main" class="nav-link active">Main</div>
-        <div class="header-nav__wrapper">
-        <ul class="header-nav__list">
-            <li><a href="#" data-screen="home" class="header-nav__item">Home</a></li>
-            <li><a href="#" data-screen="profile" class="header-nav__item">Character</a></li>
-            <li><a href="#" data-screen="settings" class="header-nav__item">Settings</a></li>
-        </ul>
-        </div>
-    </nav>
-</header>
+	<div class="character-form">
+  <h1>Create Your Character</h1>
+  <label for="charName">Character Name</label>
+  <input type="text" id="charName" placeholder="Enter name..." />
+  <button id="createBtn">Create Character</button>
+  <p id="feedback" class="hidden"></p>
+</div>
+    
+
 </body>
 </html>

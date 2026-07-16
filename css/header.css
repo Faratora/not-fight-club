@@ -1,21 +1,4 @@
-body {
-    font-family: sans-serif;
-    background: #f0f2f5;
-    margin: 0;
-    padding: 20px;
-    box-sizing: border-box;
-    font-size: 16px;
-}
-
-*, *::before, *::after {
-  box-sizing: inherit;
-}
-
-img {
-  max-width: 100%;
-  height: auto;
-}
-/*header*/
+/* header */
 .header-nav {
     display: grid;
     grid-template-columns: max-content 1fr;
@@ -25,7 +8,7 @@ img {
     line-height: 50px;
     letter-spacing: 2px;
 
-    border-bottom: 3px solid #959ba1; /* создаёт полосу под блоком */
+    border-bottom: 3px solid #959ba1;
     padding-bottom: 10px;
     margin-bottom: 30px;
 }
@@ -37,18 +20,12 @@ img {
     margin: 0;
     padding: 0;
     list-style: none;
-
 }
+
 .header-nav__list li {
     margin-right: 55px;
 }
+
 .header-nav__list li:last-child {
     margin-right: 0;
-}
-/* Кнопка  */
-.screen {
-    background: #fff;
-    padding: 200px;
-    text-align: center;
-    border-radius: 8px;
 }
