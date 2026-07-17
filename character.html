@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Character Page</title>
+     <link rel="stylesheet" href="./css/base.css">
+    <link rel="stylesheet" href="./css/index.css">   
+    <link rel="stylesheet" href="./css/header.css"> 
+    <link rel="stylesheet" href="./css/character.css">     
+</head>
+
+<body>
+
+    <div class="avatar-wrapper">
+        <div class="avatar-container">
+            <img id="avatar" src="assets/avatar/fighter2.png" alt="Аватар">
+            <button id="changeAvatarBtn">Change Avatar</button>
+<!-- Button  Fight!-->
+<div class="screen" id="homeScreen">
+    <a href="battle.html" id="newBattleBtn" data-screen="battle" class="btn btn__character">Fight!</a>
+<!--<button id="newBattleBtn">Fight!</button>-->
+</div>
+
+        </div>
+
+
+
+        <!-- Страница персонажа -->
+        <section class="screen" id="characterScreen">
+            <div class="character-card">
+
+                <!-- Блок аватара -->
+
+                <!-- Имя игрока -->
+                <h2 id="playerName">Player</h2>
+                <!-- Статистика -->
+                <ul class="stats">
+                    <li class="data-wins">Wins: <span id="wins">0</span></li>
+                    <li class="data-losses">Losses: <span id="losses">0</span></li>
+                </ul>
+            </div>
+        </section>
+
+    </div>
+
+    <!-- Модальное окно с выбором аватарки-->
+    <div id="avatarModal" class="hidden">
+
+        <div class="avatar-options">
+            <img src="assets/avatar/general.png" data-avatar="assets/avatar/general.png">
+            <img src="assets/avatar/swat.png" data-avatar="assets/avatar/swat.png">
+            <img src="assets/avatar/tanker.png" data-avatar="assets/avatar/tanker.png">
+            <img src="assets/avatar/soldier_with_binoculars.png"
+                data-avatar="assets/avatar/soldier_with_binoculars.png">
+        </div>
+        <button id="closeAvatarModal">Cancel</button>
+    </div>
+    </div>
+    
+
+</body> 
+
+</html>
