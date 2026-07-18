@@ -27,7 +27,7 @@ button,
     color: white;
     background: #4a90e2;
     border: none;
-    border-radius: 4px;
+    border-radius: 8px;
     cursor: pointer;
     transition: background 0.3s ease, transform 0.1s ease;
 }
@@ -109,7 +109,7 @@ button:active,
 input {
     font-size: 16px;
     padding: 8px 12px;
-    margin: 8px 4px;
+    /* margin: 8px 4px; */
     border-radius: 6px;
     border: 1px solid #ccc;
 }

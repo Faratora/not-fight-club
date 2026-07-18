@@ -18,7 +18,7 @@
 }
 
 .character-form input {
-    width: 95%;
+    width: 100%;
     padding: 0.5rem;
     margin-bottom: 1rem;
     border: 1px solid #ccc;
@@ -26,8 +26,8 @@
 }
 
 .character-form button {
-    width: 95%;
-    padding: 0.6rem;
+    width: 100%;
+    padding: 0.5rem;
     background: #4a90e2;
     color: white;
     border: none;
@@ -38,4 +38,9 @@
 
 .character-form button:hover {
     background: #357ab8;
+    transform: none;
+}
+
+.character-form button:active {
+    transform: none;
 }
