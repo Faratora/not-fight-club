@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Not Fight Club Codejam</title>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/header.css">
+  <link rel="stylesheet" href="css/battle.css">
+  <link rel="stylesheet" href="css/character.css">
+</head>
+
+<body>
+  <div id="nameDisplayContainer">
+    <span>Player Name:</span>
+    <span id="playerNameDisplay">Player</span>
+    <button class="btn" id="editNameBtn">Edit</button>
+
+    <div class="screen-wrapper" id="homeScreen">
+      <a href="battle.html" id="newBattleBtn" data-screen="battle" class="btn btn__setup">Fight!</a>
+    </div>
+
+  </div>
+
+
+
+
+
+
+  <div class="wrapper hidden" id="nameEditContainer">
+    <input id="playerNameInput" type="text" />
+    <button id="saveInlineBtn">Save</button>
+    <button id="cancelEditBtn">Cancel</button>
+  </div>
+  <script src="js/injectHeader.js" defer></script>
+  <script src="js/nameManager.js" defer></script>
+  <script src="js/character.js" defer></script>
+</body>
+
+</html>
