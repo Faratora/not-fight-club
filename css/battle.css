@@ -17,8 +17,10 @@
     align-items: center;
 }
 
-.BattleControls {
-    width: 500px;
+.battle-controls {
+    width: 600px;
+    min-width: 500px;
+    max-width: 800px;
     text-align: center;
 }
 
