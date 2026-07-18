@@ -30,6 +30,7 @@ button,
     border-radius: 8px;
     cursor: pointer;
     transition: background 0.3s ease, transform 0.1s ease;
+    text-decoration: none;
 }
 
 button:hover,
@@ -43,6 +44,12 @@ button:active,
 .btn:active,
 .BattleBtn:active {
     transform: scale(0.98);
+}
+
+/* Переопределение: кнопка создания персонажа не увеличивается */
+.character-form button:hover,
+.character-form button:active {
+    transform: none;
 }
 
 /* Кнопка атаки */
