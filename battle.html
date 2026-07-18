@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Battle Arena</title>
+    <link rel="stylesheet" href="./css/base.css">
+    <link rel="stylesheet" href="./css/index.css">
+    <link rel="stylesheet" href="./css/header.css">
+    <link rel="stylesheet" href="./css/battle.css">
+</head>
+
+<body>
+    <div class="battle-wrapper">
+        <div class="battle-form">
+            <!-- Противник -->
+            <div class="entity">
+                <h2 id="enemyName">Enemy</h2>
+                <img id="enemyAvatar" src="./assets/avatar/gangster.png" class="Avatar" alt="Enemy Avatar">
+                <div class="health-bar">
+                    <div class="fill" id="enemyHealthFill"></div>
+                    <span id="enemyHealthText"></span>
+                </div>
+                <!-- Победы противника -->
+                <ul class="stats">
+                    <li class="data-losses">Wins: <span id="losses">0</span></li>
+                </ul>
+
+
+            </div>
+
+            <!-- Зоны атаки -->
+            <div class="BattleControls">
+
+                <!-- Результаты побед и поражений -->
+
+
+
+
+
+                <div class="zones">
+                    <!--        <p> Please pick 1 Attack zone and 2 Defence zones</p>-->
+                    <h3>Attack Zone (choose 1)</h3>
+                    <div id="attackZones" class="zone-buttons"></div>
+                </div>
+
+                <!-- Зоны защиты -->
+                <div class="zones">
+                    <h3>Defense Zones (choose 2)</h3>
+                    <div id="defenseZones" class="zone-buttons"></div>
+                </div>
+
+                <button id="attackBtn" disabled>Attack!</button>
+
+                <!-- Лог боя -->
+                <div id="battleLog" class="log"></div>
+
+                <div class="screen" id="homeScreen">
+                    <a href="battle.html" id="newBattleBtn" data-screen="battle" class="btn">Fight!</a>
+                    <!--<button id="newBattleBtn">Fight!</button>-->
+                </div>
+
+
+
+
+            </div>
+
+            <!-- Игрок -->
+            <div class="entity">
+
+
+                <h2 id="playerName">Player</h2>
+                <img id="battleAvatar" src="./assets/avatar/fighter10.png" class="avatar">
+                <div class="health-bar">
+                    <div class="fill" id="playerHealthFill"></div>
+                    <span id="playerHealthText"></span>
+                </div>
+
+                <!-- Победы Игрока-героя -->
+                <ul class="stats">
+                    <li class="data-wins">Wins: <span id="wins">0</span></li>
+
+                </ul>
+
+
+
+            </div>
+        </div>
+
+
+
+    </div>
+</body>
+
+</html>

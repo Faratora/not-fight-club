@@ -1,0 +1,27 @@
+.battle-wrapper {
+    display: flex;
+    width: 100%;
+    height: 100%;
+    flex-direction: column;
+    /*flex: 1;*/
+    /*display: flex;*/
+    /*padding: 2rem;*/
+    /*justify-content: space-between;*/
+    /*align-items: center;*/
+    /*width: 480px;*/
+    /*background: #fff;*/
+    /*border-radius: 8px;*/
+    /*padding: 20px;*/
+    /*box-shadow: 0 2px 8px rgba(0,0,0,0.1);*/
+}
+.battle-form{
+flex: 1;
+display: flex;
+padding: 2rem;
+justify-content: space-between;
+align-items: center;}
+
+.BattleControls{
+    width: 500px;
+    text-align: center;
+}
