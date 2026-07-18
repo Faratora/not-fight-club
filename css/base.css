@@ -8,10 +8,133 @@ body {
 }
 
 *, *::before, *::after {
-  box-sizing: inherit;
+    box-sizing: inherit;
 }
 
 img {
-  max-width: 100%;
-  height: auto;
+    max-width: 100%;
+    height: auto;
+}
+
+/* Базовые стили кнопок */
+button,
+.btn,
+.BattleBtn {
+    display: inline-block;
+    padding: 0.8rem 1.5rem;
+    font-size: 1rem;
+    font-weight: bold;
+    color: white;
+    background: #4a90e2;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.1s ease;
+}
+
+button:hover,
+.btn:hover,
+.BattleBtn:hover {
+    background: #357ab8;
+    transform: scale(1.05);
+}
+
+button:active,
+.btn:active,
+.BattleBtn:active {
+    transform: scale(0.98);
+}
+
+/* Кнопка атаки */
+#attackBtn {
+    width: 100%;
+    padding: 10px;
+}
+
+#attackBtn:disabled {
+    background: #90caf9;
+    cursor: not-allowed;
+}
+
+/* Общий помощник */
+.hidden {
+    display: none;
+}
+
+/* Центрирование экрана */
+.screen {
+    padding: 10px;
+    text-align: center;
+    border-radius: 8px;
+}
+
+.screen-wrapper {
+    display: inline;
+}
+
+/* Статистика (используется на battle.html и character.html) */
+.stats {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    text-align: center;
+}
+
+.data-losses,
+.data-wins {
+    font-size: 25px;
+}
+
+.data-losses {
+    color: red;
+}
+
+.data-wins {
+    color: green;
+}
+
+/* Универсальный контент модального окна */
+.modal-content {
+    background: #fff;
+    padding: 24px;
+    border-radius: 8px;
+    text-align: center;
+    max-width: 500px;
+    width: 90%;
+    border: 2px solid black;
+    margin: auto;
+}
+
+/* Поля ввода */
+input {
+    font-size: 16px;
+    padding: 8px 12px;
+    margin: 8px 4px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+/* Обратная связь формы */
+#feedback {
+    margin-top: 1rem;
+    color: green;
+}
+
+@media (max-width: 768px) {
+    .data-losses,
+    .data-wins {
+        font-size: 18px;
+    }
+
+    .avatar-options {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+@media (max-width: 480px) {
+    #changeAvatarBtn {
+        font-size: 14px;
+        padding: 6px 10px;
+    }
 }

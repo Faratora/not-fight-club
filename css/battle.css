@@ -1,27 +1,121 @@
+/* ============================================
+   "Экран битвы
+   ============================================ */
+
 .battle-wrapper {
     display: flex;
     width: 100%;
     height: 100%;
     flex-direction: column;
-    /*flex: 1;*/
-    /*display: flex;*/
-    /*padding: 2rem;*/
-    /*justify-content: space-between;*/
-    /*align-items: center;*/
-    /*width: 480px;*/
-    /*background: #fff;*/
-    /*border-radius: 8px;*/
-    /*padding: 20px;*/
-    /*box-shadow: 0 2px 8px rgba(0,0,0,0.1);*/
 }
-.battle-form{
-flex: 1;
-display: flex;
-padding: 2rem;
-justify-content: space-between;
-align-items: center;}
 
-.battle-controls{
+.battle-form {
+    flex: 1;
+    display: flex;
+    padding: 2rem;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.BattleControls {
     width: 500px;
     text-align: center;
+}
+
+.entity {
+    margin-bottom: 16px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 300px;
+    gap: 2rem;
+}
+
+.entity h2 {
+    margin: 0 0 4px;
+    font-size: 35px;
+    text-transform: uppercase;
+}
+
+.health-bar {
+    position: relative;
+    width: 100%;
+    height: 20px;
+    background: #ddd;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.health-bar .fill {
+    height: 100%;
+    background: #4caf50;
+    width: 100%;
+    transition: width 0.3s;
+}
+
+.health-bar span {
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 12px;
+    line-height: 20px;
+    color: #000;
+}
+
+.zones {
+    margin: 5px 0;
+}
+
+.zone-buttons {
+    display: flex;
+    gap: 8px;
+}
+
+.zone-buttons button {
+    flex: 1;
+    padding: 8px;
+    border: 1px solid #888;
+    background: #fafafa;
+    cursor: pointer;
+    border-radius: 4px;
+    color: black;
+}
+
+.zone-buttons button.selected {
+    background: #ffc107;
+    border-color: #ff9800;
+}
+
+/* Лог боя */
+.log {
+    margin-top: 16px;
+    height: 200px;
+    overflow-y: auto;
+    background: #f0f0f0;
+    padding: 10px;
+    font-size: 13px;
+    line-height: 1.4;
+    border-radius: 4px;
+}
+
+.log .crit {
+    color: #e91e63;
+    font-weight: bold;
+}
+
+.log .hit {
+    color: #e9471e;
+}
+
+.log .block {
+    color: #1b833a;
+}
+
+#battleLog {
+    margin: 16px 0;
+    background: #f4f4f4;
+    padding: 12px;
+    height: auto;
+    overflow-y: auto;
 }
