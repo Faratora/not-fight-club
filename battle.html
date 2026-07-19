@@ -11,6 +11,19 @@
 </head>
 
 <body>
+    <header>
+        <nav class="header-nav container">
+            <div data-screen="main" class="nav-link active">Main</div>
+            <div class="header-nav__wrapper">
+                <ul class="header-nav__list">
+                    <li><a href="main.html" data-screen="home" class="header-nav__item">Home</a></li>
+                    <li><a href="character.html" data-screen="character" class="header-nav__item">Character</a></li>
+                    <li><a href="setup.html" data-screen="settings" class="header-nav__item">Settings</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
     <div class="battle-wrapper">
         <div class="battle-form">
             <!-- Противник -->
@@ -69,7 +82,6 @@
             </div>
         </div>
     </div>
-<script src="JS/injectHeader.js" defer></script>
     <script src="JS/battleData.js" defer></script>
     <script src="JS/battleLogic.js" defer></script>
     <script src="JS/battlePersistence.js" defer></script>
