@@ -57,6 +57,10 @@
     transition: width 0.3s;
 }
 
+#enemyHealthFill {
+    background: #e74c3c;
+}
+
 .health-bar span {
     position: absolute;
     top: 0;
