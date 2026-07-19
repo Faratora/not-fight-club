@@ -57,3 +57,8 @@
 .avatar-options img:hover {
     border-color: #007bff;
 }
+
+.avatar-options img.selected {
+    border-color: #28a745;
+    box-shadow: 0 0 8px rgba(40, 167, 69, 0.6);
+}
