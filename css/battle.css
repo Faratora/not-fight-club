@@ -1,7 +1,3 @@
-/* ============================================
-   "Экран битвы
-   ============================================ */
-
 .battle-wrapper {
     display: flex;
     width: 100%;
@@ -23,7 +19,7 @@
     max-width: 800px;
     text-align: center;
     padding-left: 10px;
-    padding-right: 10px;
+    padding-right: 20px;
 }
 
 .entity {
@@ -33,6 +29,12 @@
     align-items: center;
     width: 300px;
     gap: 2rem;
+}
+
+.entity img.avatar {
+    width: 200px;
+    height: 250px;
+    object-fit: contain;
 }
 
 .entity h2 {

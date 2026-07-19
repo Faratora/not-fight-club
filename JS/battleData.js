@@ -46,6 +46,13 @@ const DEFAULT_PLAYER_STATE = {
 
 const BATTLE_STATE_KEY = "currentBattleState";
 
+// ============================================
+// СОСТОЯНИЕ ИГРЫ
+// ============================================
+
+// Текущий аватар берём из localStorage (может быть изменён на другой странице)
+const currentAvatar = localStorage.getItem("selectedAvatar") || "assets/avatar/fighter10.png";
+
 let state = {
   player: { ...DEFAULT_PLAYER_STATE },
   enemy: null,

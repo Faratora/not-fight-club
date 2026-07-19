@@ -18,6 +18,7 @@ function initBattleElements() {
   const enemyNameEl = document.getElementById("enemyName");
   const playerNameEl = document.getElementById("playerName");
   const enemyAvatarEl = document.getElementById("enemyAvatar");
+  const battleAvatarEl = document.getElementById("battleAvatar");
   const attackZonesEl = document.getElementById("attackZones");
   const defendZonesEl = document.getElementById("defenseZones");
   const attackBtn = document.getElementById("attackBtn");
@@ -51,6 +52,11 @@ function initBattleElements() {
     enemyAvatarEl.src = state.enemy.avatar;
     enemyAvatarEl.alt = `Avatar of ${state.enemy.name}`;
     playerNameEl.textContent = state.player.name;
+    
+    // Обновляем аватар игрока (берём актуальный из localStorage)
+    if (battleAvatarEl) {
+      battleAvatarEl.src = currentAvatar;
+    }
 
     if (!fromSaved) {
       ZONES.forEach((zone) => {
