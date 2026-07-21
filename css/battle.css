@@ -98,34 +98,55 @@
 }
 
 /* Лог боя */
-.log {
-    margin-top: 16px;
+.battle-log {
+    margin: 16px 0;
     height: 200px;
     overflow-y: auto;
-    background: #f0f0f0;
     padding: 10px;
-    font-size: 13px;
-    line-height: 1.4;
-    border-radius: 4px;
+    font-size: 16px;
+    line-height: 1.6;
+    border-top: 1px solid #2a2a3e;
+    height: auto;
+    font-family: 'Courier New', monospace;
+    font-weight: bold;
+    background: #1a1a2e;
+    color: #fff;
 }
 
-.log .crit {
-    color: #361ee9;
+/* Цвета для элементов лога */
+.battle-log .who {
+    color: #5dade2;
     font-weight: bold;
 }
 
-.log .hit {
-    color: #e9471e;
+.battle-log .whom {
+    color: #f0b6c9;
+    font-weight: bold;
 }
 
-.log .block {
-    color: #1b833a;
+.battle-log .where {
+    color: #c39bd3;
+    font-style: italic;
 }
 
-#battleLog {
-    margin: 16px 0;
-    background: #f4f4f4;
-    padding: 12px;
-    height: auto;
-    overflow-y: auto;
+.battle-log .blocked {
+    color: #6fcf97;
+    font-weight: bold;
+}
+
+.battle-log .crit-text {
+    color: #f4d03f;
+    font-weight: bold;
+}
+
+.battle-log .damage {
+    color: #e74c3c;
+    font-weight: bold;
+}
+
+/* Отдельные записи лога */
+.battle-log > div {
+    margin-bottom: 8px;
+    padding: 4px 0;
+    border-bottom: 1px solid #2a2a3e;
 }

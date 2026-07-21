@@ -29,27 +29,27 @@
 
             <!-- Зоны атаки -->
             <div class="battle-controls">
-
+                <h3>Choose Actions</h3>
                 <!-- Результаты побед и поражений -->
                 <div class="zones">
                     <!--        <p> Please pick 1 Attack zone and 2 Defence zones</p>-->
-                    <h3>Attack Zone (choose 1)</h3>
+                    <label>Attack Zone (choose 1):</label>
                     <div id="attackZones" class="zone-buttons"></div>
                 </div>
 
                 <!-- Зоны защиты -->
                 <div class="zones">
-                    <h3>Defense Zones (choose 2)</h3>
+                    <label>Defend Zones (choose 2):</label>
                     <div id="defenseZones" class="zone-buttons"></div>
                 </div>
 
                 <button id="attackBtn" disabled>Attack!</button>
 
                 <!-- Лог боя -->
-                <div id="battleLog" class="log"></div>
+                <div id="battleLog" class="battle-log"></div>
 
                 <div class="screen" id="homeScreen">
-                    <a href="battle.html" id="newBattleBtn" data-screen="battle" class="btn">Fight!</a>
+                    <a href="battle.html" id="newBattleBtn" data-screen="battle" class="btn">Leave Battle</a>
                 </div>
             </div>
 
@@ -78,4 +78,5 @@
     <script src="JS/app.js" defer></script>
     <script src="JS/stats.js" defer></script>
 </body>
+
 </html>

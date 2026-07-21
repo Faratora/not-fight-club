@@ -44,37 +44,41 @@ function handleStrike({
   let damage = attacker.damage;
   if (isCrit) damage = Math.floor(damage * attacker.critMult);
 
-  const attackerName = `<strong>${attacker.name.toLocaleUpperCase(
-    "ru-RU"
-  )}</strong>`;
-  const defenderName = `<strong>${defender.name.toLocaleUpperCase(
-    "ru-RU"
-  )}</strong>`;
+  const who = `<span class="who">${attacker.name.toLocaleUpperCase("ru-RU")}</span>`;
+  const whom = `<span class="whom">${defender.name.toLocaleUpperCase("ru-RU")}</span>`;
+  const where = `<span class="where">${attackZone}</span>`;
 
   if (defendZones.includes(attackZone)) {
+    // Блок
     if (isCrit) {
+      // Крит пробивает блок
       defender.HP = Math.max(0, defender.HP - damage);
       state.log.push(
-        `<span class="${cssCrit}">` +
-          `${attackerName} CRITICAL on ${defenderName} in ${attackZone}! ` +
-          `Block penetrated, dealt ${damage} damage` +
-          `</span>`
+        `${who} attacked ${whom} in ${where}. ` +
+          `<span class="crit-text">CRIT! BLOCK PENETRATED!</span> ` +
+          `<span class="damage">${damage}</span> damage`
       );
     } else {
       state.log.push(
-        `<span class="${cssBlock}">` +
-          `${attackerName} attacked ${defenderName} in ${attackZone}, but it was blocked` +
-          `</span>`
+        `${who} attacked ${whom} in ${where}. ` +
+          `<span class="blocked">BLOCKED</span>`
       );
     }
   } else {
+    // Попадание
     defender.HP = Math.max(0, defender.HP - damage);
-    state.log.push(
-      `<span class="${isCrit ? cssCrit : cssHit}">` +
-        `${attackerName} hit ${defenderName} in ${attackZone}, dealt ${damage} damage` +
-        `${isCrit ? " (CRIT!)" : ""}` +
-        `</span>`
-    );
+    if (isCrit) {
+      state.log.push(
+        `${who} hit ${whom} in ${where}! ` +
+          `<span class="crit-text">CRIT!</span> ` +
+          `<span class="damage">${damage}</span> damage`
+      );
+    } else {
+      state.log.push(
+        `${who} hit ${whom} in ${where}! ` +
+          `<span class="damage">${damage}</span> damage`
+      );
+    }
   }
 }
 
