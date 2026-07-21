@@ -58,21 +58,22 @@ function initBattleElements() {
       battleAvatarEl.src = currentAvatar;
     }
 
+    // Создаём кнопки зон
+    ZONES.forEach((zone) => {
+      const btnA = document.createElement("button");
+      btnA.textContent = zone;
+      btnA.dataset.zone = zone;
+      btnA.addEventListener("click", onSelectAttack);
+      attackZonesEl.appendChild(btnA);
+
+      const btnD = document.createElement("button");
+      btnD.textContent = zone;
+      btnD.dataset.zone = zone;
+      btnD.addEventListener("click", onSelectDefend);
+      defendZonesEl.appendChild(btnD);
+    });
+
     if (!fromSaved) {
-      ZONES.forEach((zone) => {
-        const btnA = document.createElement("button");
-        btnA.textContent = zone;
-        btnA.dataset.zone = zone;
-        btnA.addEventListener("click", onSelectAttack);
-        attackZonesEl.appendChild(btnA);
-
-        const btnD = document.createElement("button");
-        btnD.textContent = zone;
-        btnD.dataset.zone = zone;
-        btnD.addEventListener("click", onSelectDefend);
-        defendZonesEl.appendChild(btnD);
-      });
-
       playerAttack = null;
       playerDefend.clear();
     } else {
@@ -174,19 +175,23 @@ function initBattleElements() {
     saveBattleState();
 
     if (state.player.HP <= 0 || state.enemy.HP <= 0) {
-      attackBtn.disabled = true;
+    state.finished = true;
+    const attackBtn = document.getElementById("attackBtn");
+    if (attackBtn) attackBtn.disabled = true;
 
-      if (state.player.HP > 0) {
-        state.log.push("🏆 You win!");
-        Stats.update("win");
-      } else {
-        state.log.push("💀 You lose...");
-        Stats.update("loss");
-      }
-      renderLog(logEl);
+    if (state.player.HP > 0 && state.enemy.HP <= 0) {
+      state.log.push(`<div class="log-entry log-entry-win">🏆 <span class="who">${state.player.name}</span> wins! <span class="whom">${state.enemy.name}</span> defeated.</div>`);
+      Stats.update("win");
       Stats.render();
-
-      clearBattleState();
+    } else if (state.player.HP <= 0 && state.enemy.HP > 0) {
+      state.log.push(`<div class="log-entry log-entry-lose">💀 <span class="whom">${state.player.name}</span> loses... <span class="who">${state.enemy.name}</span> wins.</div>`);
+      Stats.update("loss");
+      Stats.render();
+    } else {
+      state.log.push(`<div class="log-entry log-entry-draw">🤝 Draw! Both fighters fell simultaneously.</div>`);
+    }
+    renderLog(logEl);
+    clearBattleState();
     }
   });
 
