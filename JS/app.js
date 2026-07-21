@@ -1,4 +1,4 @@
-document.getElementById('newBattleBtn').addEventListener('click', (event) => {
+document.getElementById('btn').addEventListener('click', (event) => {
     event.preventDefault();
     localStorage.removeItem('currentBattleState');
     window.location.href = 'battle.html';

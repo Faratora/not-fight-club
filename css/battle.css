@@ -109,11 +109,15 @@
     height: auto;
     font-family: 'Courier New', monospace;
     font-weight: bold;
-    background: #1a1a2e;
+    background: transparent;
     color: #fff;
 }
 
-/* Цвета для элементов лога */
+/* фон только когда есть записи */
+.battle-log:not(:empty) {
+    background: #1a1a2e;
+}
+
 .battle-log .who {
     color: #5dade2;
     font-weight: bold;
@@ -144,9 +148,6 @@
     font-weight: bold;
 }
 
-/* Отдельные записи лога */
 .battle-log > div {
-    margin-bottom: 8px;
-    padding: 4px 0;
     border-bottom: 1px solid #2a2a3e;
 }

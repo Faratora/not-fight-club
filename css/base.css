@@ -18,8 +18,7 @@ img {
 
 /* Базовые стили кнопок */
 button,
-.btn,
-.BattleBtn {
+.btn {
     display: inline-block;
     padding: 0.8rem 1.5rem;
     font-size: 1rem;
@@ -34,15 +33,13 @@ button,
 }
 
 button:hover,
-.btn:hover,
-.BattleBtn:hover {
+.btn:hover {
     background: #357ab8;
     transform: scale(1.05);
 }
 
 button:active,
-.btn:active,
-.BattleBtn:active {
+.btn:active {
     transform: scale(0.98);
 }
 

@@ -1,11 +1,6 @@
-/* ============================================
-   экран персонажа, форма создания,
-   редактирование имени и модалка аватара   
-   ============================================ */
-
-/* Обёртка аватара / карточка персонажа */
 .avatar-wrapper {
     display: flex;
+    justify-content: center;
     flex-wrap: wrap;
     gap: 10px;
     padding: 15px;
@@ -17,10 +12,6 @@
     flex-direction: column;
     align-items: center;
     gap: 8px;
-}
-
-.btn__character {
-    margin: 10px;
 }
 
 .character-card {
@@ -73,8 +64,4 @@
     width: 100%;
     max-width: 500px;
     font-size: 20px;
-}
-
-.btn_setup {
-    margin-left: 20px;
 }
