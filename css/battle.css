@@ -39,7 +39,7 @@
 
 .entity h2 {
     margin: 0 0 4px;
-    font-size: 35px;
+    font-size: 25px;
     text-transform: uppercase;
 }
 
@@ -59,7 +59,12 @@
     transition: width 0.3s;
 }
 
-#enemyHealthFill {
+/* Враг — красный */
+.fill {
+    background: #4caf50;
+}
+
+.enemy-fill {
     background: #e74c3c;
 }
 
